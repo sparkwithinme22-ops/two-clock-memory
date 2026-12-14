@@ -1,0 +1,473 @@
+{
+  "description": "Fresh synthetic residence histories with matched date questions.",
+  "histories": [
+    {
+      "history_id": "residence_1",
+      "messages": [
+        {
+          "source_id": "residence_1_old",
+          "speaker": "Vikram",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "I moved to Vadodara on February 1, 2025."
+        },
+        {
+          "source_id": "residence_1_new",
+          "speaker": "Vikram",
+          "recorded_at": "2025-02-10T18:00",
+          "text": "I moved to Rajkot four days ago."
+        }
+      ],
+      "labeled_updates": {
+        "residence_1_old": {
+          "subject": "Vikram",
+          "location": "Vadodara",
+          "effective_date": "2025-02-01"
+        },
+        "residence_1_new": {
+          "subject": "Vikram",
+          "location": "Rajkot",
+          "effective_date": "2025-02-06"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_1_current",
+          "type": "current",
+          "question": "Where does Vikram currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Rajkot",
+          "expected_source_id": "residence_1_new",
+          "stale_answers": [
+            "Vadodara"
+          ]
+        },
+        {
+          "question_id": "residence_1_history",
+          "type": "historical",
+          "question": "Where was Vikram living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Vadodara",
+          "expected_source_id": "residence_1_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_1_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 9, what was Vikram's last known residence on that day?",
+          "effective_at": "2025-02-09T12:00",
+          "known_at": "2025-02-09T23:59",
+          "expected_answer": "Vadodara",
+          "expected_source_id": "residence_1_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_1_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Vikram living on February 9?",
+          "effective_at": "2025-02-09T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Rajkot",
+          "expected_source_id": "residence_1_new",
+          "stale_answers": [
+            "Vadodara"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "residence_2",
+      "messages": [
+        {
+          "source_id": "residence_2_old",
+          "speaker": "Celia",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "I settled in Bilbao on February 1, 2025."
+        },
+        {
+          "source_id": "residence_2_new",
+          "speaker": "Celia",
+          "recorded_at": "2025-02-12T18:00",
+          "text": "I relocated to Alicante a week ago."
+        },
+        {
+          "source_id": "residence_2_other",
+          "speaker": "Celia",
+          "recorded_at": "2025-02-14T10:00",
+          "text": "I may move to Vigo in the summer."
+        }
+      ],
+      "labeled_updates": {
+        "residence_2_old": {
+          "subject": "Celia",
+          "location": "Bilbao",
+          "effective_date": "2025-02-01"
+        },
+        "residence_2_new": {
+          "subject": "Celia",
+          "location": "Alicante",
+          "effective_date": "2025-02-05"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_2_current",
+          "type": "current",
+          "question": "Where does Celia currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Alicante",
+          "expected_source_id": "residence_2_new",
+          "stale_answers": [
+            "Bilbao"
+          ]
+        },
+        {
+          "question_id": "residence_2_history",
+          "type": "historical",
+          "question": "Where was Celia living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Bilbao",
+          "expected_source_id": "residence_2_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_2_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 11, what was Celia's last known residence on that day?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-11T23:59",
+          "expected_answer": "Bilbao",
+          "expected_source_id": "residence_2_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_2_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Celia living on February 11?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Alicante",
+          "expected_source_id": "residence_2_new",
+          "stale_answers": [
+            "Bilbao"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "residence_3",
+      "messages": [
+        {
+          "source_id": "residence_3_old",
+          "speaker": "Ivo",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "My sister Nora moved to Split on February 1, 2025."
+        },
+        {
+          "source_id": "residence_3_new",
+          "speaker": "Ivo",
+          "recorded_at": "2025-02-11T18:00",
+          "text": "She moved to Rijeka on February 7, 2025."
+        }
+      ],
+      "labeled_updates": {
+        "residence_3_old": {
+          "subject": "Nora",
+          "location": "Split",
+          "effective_date": "2025-02-01"
+        },
+        "residence_3_new": {
+          "subject": "Nora",
+          "location": "Rijeka",
+          "effective_date": "2025-02-07"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_3_current",
+          "type": "current",
+          "question": "Where does Nora currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Rijeka",
+          "expected_source_id": "residence_3_new",
+          "stale_answers": [
+            "Split"
+          ]
+        },
+        {
+          "question_id": "residence_3_history",
+          "type": "historical",
+          "question": "Where was Nora living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Split",
+          "expected_source_id": "residence_3_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_3_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 10, what was Nora's last known residence on that day?",
+          "effective_at": "2025-02-10T12:00",
+          "known_at": "2025-02-10T23:59",
+          "expected_answer": "Split",
+          "expected_source_id": "residence_3_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_3_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Nora living on February 10?",
+          "effective_at": "2025-02-10T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Rijeka",
+          "expected_source_id": "residence_3_new",
+          "stale_answers": [
+            "Split"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "residence_4",
+      "messages": [
+        {
+          "source_id": "residence_4_old",
+          "speaker": "Omar",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "On February 1, 2025, I moved to Aswan."
+        },
+        {
+          "source_id": "residence_4_new",
+          "speaker": "Omar",
+          "recorded_at": "2025-02-12T18:00",
+          "text": "I've been living in Alexandria since February 8, 2025."
+        },
+        {
+          "source_id": "residence_4_other",
+          "speaker": "Omar",
+          "recorded_at": "2025-02-14T10:00",
+          "text": "I visited Cairo for work last weekend."
+        }
+      ],
+      "labeled_updates": {
+        "residence_4_old": {
+          "subject": "Omar",
+          "location": "Aswan",
+          "effective_date": "2025-02-01"
+        },
+        "residence_4_new": {
+          "subject": "Omar",
+          "location": "Alexandria",
+          "effective_date": "2025-02-08"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_4_current",
+          "type": "current",
+          "question": "Where does Omar currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Alexandria",
+          "expected_source_id": "residence_4_new",
+          "stale_answers": [
+            "Aswan"
+          ]
+        },
+        {
+          "question_id": "residence_4_history",
+          "type": "historical",
+          "question": "Where was Omar living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Aswan",
+          "expected_source_id": "residence_4_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_4_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 11, what was Omar's last known residence on that day?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-11T23:59",
+          "expected_answer": "Aswan",
+          "expected_source_id": "residence_4_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_4_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Omar living on February 11?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Alexandria",
+          "expected_source_id": "residence_4_new",
+          "stale_answers": [
+            "Aswan"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "residence_5",
+      "messages": [
+        {
+          "source_id": "residence_5_old",
+          "speaker": "Marta",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "I moved to Kraków on February 1, 2025."
+        },
+        {
+          "source_id": "residence_5_new",
+          "speaker": "Marta",
+          "recorded_at": "2025-02-13T18:00",
+          "text": "A week ago I moved to Gdańsk."
+        }
+      ],
+      "labeled_updates": {
+        "residence_5_old": {
+          "subject": "Marta",
+          "location": "Kraków",
+          "effective_date": "2025-02-01"
+        },
+        "residence_5_new": {
+          "subject": "Marta",
+          "location": "Gdańsk",
+          "effective_date": "2025-02-06"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_5_current",
+          "type": "current",
+          "question": "Where does Marta currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Gdańsk",
+          "expected_source_id": "residence_5_new",
+          "stale_answers": [
+            "Kraków"
+          ]
+        },
+        {
+          "question_id": "residence_5_history",
+          "type": "historical",
+          "question": "Where was Marta living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Kraków",
+          "expected_source_id": "residence_5_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_5_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 12, what was Marta's last known residence on that day?",
+          "effective_at": "2025-02-12T12:00",
+          "known_at": "2025-02-12T23:59",
+          "expected_answer": "Kraków",
+          "expected_source_id": "residence_5_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_5_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Marta living on February 12?",
+          "effective_at": "2025-02-12T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Gdańsk",
+          "expected_source_id": "residence_5_new",
+          "stale_answers": [
+            "Kraków"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "residence_6",
+      "messages": [
+        {
+          "source_id": "residence_6_old",
+          "speaker": "Samir",
+          "recorded_at": "2025-02-02T18:00",
+          "text": "My cousin Leila moved to Batumi on February 1, 2025."
+        },
+        {
+          "source_id": "residence_6_new",
+          "speaker": "Samir",
+          "recorded_at": "2025-02-12T18:00",
+          "text": "She relocated to Kutaisi three days ago."
+        },
+        {
+          "source_id": "residence_6_other",
+          "speaker": "Samir",
+          "recorded_at": "2025-02-14T10:00",
+          "text": "I might move to Tbilisi later in the year."
+        }
+      ],
+      "labeled_updates": {
+        "residence_6_old": {
+          "subject": "Leila",
+          "location": "Batumi",
+          "effective_date": "2025-02-01"
+        },
+        "residence_6_new": {
+          "subject": "Leila",
+          "location": "Kutaisi",
+          "effective_date": "2025-02-09"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "residence_6_current",
+          "type": "current",
+          "question": "Where does Leila currently live?",
+          "effective_at": "2025-02-15T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Kutaisi",
+          "expected_source_id": "residence_6_new",
+          "stale_answers": [
+            "Batumi"
+          ]
+        },
+        {
+          "question_id": "residence_6_history",
+          "type": "historical",
+          "question": "Where was Leila living on February 3?",
+          "effective_at": "2025-02-03T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Batumi",
+          "expected_source_id": "residence_6_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_6_then",
+          "type": "delayed_report",
+          "question": "Using what had been reported by February 11, what was Leila's last known residence on that day?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-11T23:59",
+          "expected_answer": "Batumi",
+          "expected_source_id": "residence_6_old",
+          "stale_answers": []
+        },
+        {
+          "question_id": "residence_6_later",
+          "type": "delayed_report",
+          "question": "Using reports through February 15, where was Leila living on February 11?",
+          "effective_at": "2025-02-11T12:00",
+          "known_at": "2025-02-15T23:59",
+          "expected_answer": "Kutaisi",
+          "expected_source_id": "residence_6_new",
+          "stale_answers": [
+            "Batumi"
+          ]
+        }
+      ]
+    }
+  ]
+}

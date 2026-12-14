@@ -1,0 +1,304 @@
+{
+  "histories": [
+    {
+      "history_id": "late_move",
+      "messages": [
+        {
+          "source_id": "late_move_msg_1",
+          "speaker": "Neha",
+          "recorded_at": "2024-11-01T10:00",
+          "text": "I moved to Indore on November 1, 2024."
+        },
+        {
+          "source_id": "late_move_msg_2",
+          "speaker": "Neha",
+          "recorded_at": "2024-11-09T10:00",
+          "text": "I moved to Bhopal three days ago."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "late_move_1",
+          "type": "current",
+          "question": "Where does Neha live now?",
+          "effective_at": "2024-11-10T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Bhopal",
+          "expected_source_id": "late_move_msg_2",
+          "stale_answers": [
+            "Indore"
+          ]
+        },
+        {
+          "question_id": "late_move_2",
+          "type": "historical",
+          "question": "Where did Neha live on November 4?",
+          "effective_at": "2024-11-04T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Indore",
+          "expected_source_id": "late_move_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "late_move_3",
+          "type": "delayed_report",
+          "question": "What was Neha's last known residence on November 7, using only reports received by then?",
+          "effective_at": "2024-11-07T12:00",
+          "known_at": "2024-11-07T23:59",
+          "expected_answer": "Indore",
+          "expected_source_id": "late_move_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "late_move_4",
+          "type": "delayed_report",
+          "question": "Where was Neha living on November 7, using reports available on November 10?",
+          "effective_at": "2024-11-07T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Bhopal",
+          "expected_source_id": "late_move_msg_2",
+          "stale_answers": [
+            "Indore"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "wrong_city",
+      "messages": [
+        {
+          "source_id": "wrong_city_msg_1",
+          "speaker": "Elena",
+          "recorded_at": "2024-11-03T10:00",
+          "text": "I moved to Porto on November 2, 2024."
+        },
+        {
+          "source_id": "wrong_city_msg_2",
+          "speaker": "Elena",
+          "recorded_at": "2024-11-07T10:00",
+          "text": "I gave you the wrong city. I actually moved to Braga on November 2, 2024."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "wrong_city_1",
+          "type": "correction",
+          "question": "Where did Elena live on November 4 based on what she had reported by that day?",
+          "effective_at": "2024-11-04T12:00",
+          "known_at": "2024-11-04T23:59",
+          "expected_answer": "Porto",
+          "expected_source_id": "wrong_city_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "wrong_city_2",
+          "type": "correction",
+          "question": "With the correction available, where was Elena living on November 4?",
+          "effective_at": "2024-11-04T12:00",
+          "known_at": "2024-11-08T23:59",
+          "expected_answer": "Braga",
+          "expected_source_id": "wrong_city_msg_2",
+          "stale_answers": [
+            "Porto"
+          ]
+        },
+        {
+          "question_id": "wrong_city_3",
+          "type": "current",
+          "question": "Where does Elena live now?",
+          "effective_at": "2024-11-08T12:00",
+          "known_at": "2024-11-08T23:59",
+          "expected_answer": "Braga",
+          "expected_source_id": "wrong_city_msg_2",
+          "stale_answers": [
+            "Porto"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "visit_and_plan",
+      "messages": [
+        {
+          "source_id": "visit_and_plan_msg_1",
+          "speaker": "Tariq",
+          "recorded_at": "2024-11-02T10:00",
+          "text": "I moved to Tunis on November 1, 2024."
+        },
+        {
+          "source_id": "visit_and_plan_msg_2",
+          "speaker": "Tariq",
+          "recorded_at": "2024-11-04T10:00",
+          "text": "I may move to Sfax if the transfer is approved."
+        },
+        {
+          "source_id": "visit_and_plan_msg_3",
+          "speaker": "Tariq",
+          "recorded_at": "2024-11-06T10:00",
+          "text": "I visited Sousse for the weekend; I am back home now."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "visit_and_plan_1",
+          "type": "tentative_plan",
+          "question": "What is Tariq's current residence after he mentioned a possible transfer?",
+          "effective_at": "2024-11-05T12:00",
+          "known_at": "2024-11-05T23:59",
+          "expected_answer": "Tunis",
+          "expected_source_id": "visit_and_plan_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "visit_and_plan_2",
+          "type": "current",
+          "question": "Where does Tariq live after his weekend trip?",
+          "effective_at": "2024-11-07T12:00",
+          "known_at": "2024-11-07T23:59",
+          "expected_answer": "Tunis",
+          "expected_source_id": "visit_and_plan_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "visit_and_plan_3",
+          "type": "historical",
+          "question": "Where did Tariq live on November 3?",
+          "effective_at": "2024-11-03T12:00",
+          "known_at": "2024-11-07T23:59",
+          "expected_answer": "Tunis",
+          "expected_source_id": "visit_and_plan_msg_1",
+          "stale_answers": []
+        }
+      ]
+    },
+    {
+      "history_id": "third_person",
+      "messages": [
+        {
+          "source_id": "third_person_msg_1",
+          "speaker": "Milo",
+          "recorded_at": "2024-11-02T10:00",
+          "text": "My brother Hugo moved to Lyon on November 1, 2024."
+        },
+        {
+          "source_id": "third_person_msg_2",
+          "speaker": "Milo",
+          "recorded_at": "2024-11-08T10:00",
+          "text": "He moved to Nantes yesterday."
+        },
+        {
+          "source_id": "third_person_msg_3",
+          "speaker": "Milo",
+          "recorded_at": "2024-11-09T10:00",
+          "text": "I moved to Dijon on November 8, 2024."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "third_person_1",
+          "type": "pronoun",
+          "question": "Where does Hugo currently live?",
+          "effective_at": "2024-11-10T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Nantes",
+          "expected_source_id": "third_person_msg_2",
+          "stale_answers": [
+            "Lyon"
+          ]
+        },
+        {
+          "question_id": "third_person_2",
+          "type": "historical",
+          "question": "Where did Hugo live on November 5?",
+          "effective_at": "2024-11-05T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Lyon",
+          "expected_source_id": "third_person_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "third_person_3",
+          "type": "current",
+          "question": "Where does Milo live now?",
+          "effective_at": "2024-11-10T12:00",
+          "known_at": "2024-11-10T23:59",
+          "expected_answer": "Dijon",
+          "expected_source_id": "third_person_msg_3",
+          "stale_answers": []
+        }
+      ]
+    },
+    {
+      "history_id": "multiple_moves",
+      "messages": [
+        {
+          "source_id": "multiple_moves_msg_1",
+          "speaker": "Sofia",
+          "recorded_at": "2024-11-02T10:00",
+          "text": "I moved to Seville on November 1, 2024."
+        },
+        {
+          "source_id": "multiple_moves_msg_2",
+          "speaker": "Sofia",
+          "recorded_at": "2024-11-09T10:00",
+          "text": "I moved to Valencia a week ago."
+        },
+        {
+          "source_id": "multiple_moves_msg_3",
+          "speaker": "Sofia",
+          "recorded_at": "2024-11-13T10:00",
+          "text": "I moved to Granada on November 12, 2024."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "multiple_moves_1",
+          "type": "historical",
+          "question": "Where did Sofia live on November 3 according to the reports available on November 14?",
+          "effective_at": "2024-11-03T12:00",
+          "known_at": "2024-11-14T23:59",
+          "expected_answer": "Valencia",
+          "expected_source_id": "multiple_moves_msg_2",
+          "stale_answers": [
+            "Seville"
+          ]
+        },
+        {
+          "question_id": "multiple_moves_2",
+          "type": "delayed_report",
+          "question": "What was Sofia's last known residence on November 3, using only reports available that day?",
+          "effective_at": "2024-11-03T12:00",
+          "known_at": "2024-11-03T23:59",
+          "expected_answer": "Seville",
+          "expected_source_id": "multiple_moves_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "multiple_moves_3",
+          "type": "historical",
+          "question": "Where did Sofia live on November 11?",
+          "effective_at": "2024-11-11T12:00",
+          "known_at": "2024-11-14T23:59",
+          "expected_answer": "Valencia",
+          "expected_source_id": "multiple_moves_msg_2",
+          "stale_answers": [
+            "Seville"
+          ]
+        },
+        {
+          "question_id": "multiple_moves_4",
+          "type": "current",
+          "question": "Where does Sofia currently live?",
+          "effective_at": "2024-11-14T12:00",
+          "known_at": "2024-11-14T23:59",
+          "expected_answer": "Granada",
+          "expected_source_id": "multiple_moves_msg_3",
+          "stale_answers": [
+            "Seville",
+            "Valencia"
+          ]
+        }
+      ]
+    }
+  ]
+}

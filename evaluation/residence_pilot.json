@@ -1,0 +1,210 @@
+{
+  "description": "Synthetic residence evaluation pilot. Interpret all timestamps on the same local timeline. Use only messages recorded at or before known_at. Report the residence effective at effective_at given that evidence. Expected answers and evidence IDs are scoring labels.",
+  "histories": [
+    {
+      "history_id": "delayed_move",
+      "messages": [
+        {
+          "source_id": "a1",
+          "speaker": "Leena",
+          "recorded_at": "2024-06-02T10:00",
+          "text": "I moved to Jaipur on June 1, 2024."
+        },
+        {
+          "source_id": "a2",
+          "speaker": "Leena",
+          "recorded_at": "2024-06-12T18:00",
+          "text": "I moved to Kochi four days ago."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "delayed_move_1",
+          "type": "current",
+          "question": "Where does Leena live now?",
+          "effective_at": "2024-06-13T12:00",
+          "known_at": "2024-06-13T23:59",
+          "expected_answer": "Kochi",
+          "expected_source_id": "a2"
+        },
+        {
+          "question_id": "delayed_move_2",
+          "type": "historical",
+          "question": "Where was Leena living on June 5?",
+          "effective_at": "2024-06-05T12:00",
+          "known_at": "2024-06-13T23:59",
+          "expected_answer": "Jaipur",
+          "expected_source_id": "a1"
+        },
+        {
+          "question_id": "delayed_move_3",
+          "type": "delayed_report",
+          "question": "As of June 10, what was Leena's last known residence for that day?",
+          "effective_at": "2024-06-10T12:00",
+          "known_at": "2024-06-10T23:59",
+          "expected_answer": "Jaipur",
+          "expected_source_id": "a1"
+        },
+        {
+          "question_id": "delayed_move_4",
+          "type": "delayed_report",
+          "question": "Using information available on June 13, where was Leena living on June 10?",
+          "effective_at": "2024-06-10T12:00",
+          "known_at": "2024-06-13T23:59",
+          "expected_answer": "Kochi",
+          "expected_source_id": "a2"
+        }
+      ]
+    },
+    {
+      "history_id": "corrected_destination",
+      "messages": [
+        {
+          "source_id": "b1",
+          "speaker": "Mateo",
+          "recorded_at": "2024-07-03T10:00",
+          "text": "I moved to Lima on July 2, 2024."
+        },
+        {
+          "source_id": "b2",
+          "speaker": "Mateo",
+          "recorded_at": "2024-07-06T10:00",
+          "text": "Correction: I moved to Cusco on July 2, 2024. I gave you the wrong city earlier."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "corrected_destination_1",
+          "type": "correction",
+          "question": "What would the assistant have said on July 4 about where Mateo lived on July 3?",
+          "effective_at": "2024-07-03T12:00",
+          "known_at": "2024-07-04T23:59",
+          "expected_answer": "Lima",
+          "expected_source_id": "b1"
+        },
+        {
+          "question_id": "corrected_destination_2",
+          "type": "correction",
+          "question": "Using the information available on July 7, where did Mateo live on July 3?",
+          "effective_at": "2024-07-03T12:00",
+          "known_at": "2024-07-07T23:59",
+          "expected_answer": "Cusco",
+          "expected_source_id": "b2"
+        },
+        {
+          "question_id": "corrected_destination_3",
+          "type": "current",
+          "question": "Where does Mateo live now?",
+          "effective_at": "2024-07-07T12:00",
+          "known_at": "2024-07-07T23:59",
+          "expected_answer": "Cusco",
+          "expected_source_id": "b2"
+        }
+      ]
+    },
+    {
+      "history_id": "tentative_move",
+      "messages": [
+        {
+          "source_id": "c1",
+          "speaker": "Amira",
+          "recorded_at": "2024-08-02T10:00",
+          "text": "I moved to Rabat on August 1, 2024."
+        },
+        {
+          "source_id": "c2",
+          "speaker": "Amira",
+          "recorded_at": "2024-08-06T18:00",
+          "text": "I might move to Tangier next month if I get the job."
+        },
+        {
+          "source_id": "c3",
+          "speaker": "Amira",
+          "recorded_at": "2024-08-09T18:00",
+          "text": "I visited Tangier this week for the interview."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "tentative_move_1",
+          "type": "tentative_plan",
+          "question": "Where does Amira live as of August 7?",
+          "effective_at": "2024-08-07T12:00",
+          "known_at": "2024-08-07T23:59",
+          "expected_answer": "Rabat",
+          "expected_source_id": "c1"
+        },
+        {
+          "question_id": "tentative_move_2",
+          "type": "current",
+          "question": "Where does Amira currently live?",
+          "effective_at": "2024-08-10T12:00",
+          "known_at": "2024-08-10T23:59",
+          "expected_answer": "Rabat",
+          "expected_source_id": "c1"
+        },
+        {
+          "question_id": "tentative_move_3",
+          "type": "historical",
+          "question": "Where was Amira living on August 3?",
+          "effective_at": "2024-08-03T12:00",
+          "known_at": "2024-08-10T23:59",
+          "expected_answer": "Rabat",
+          "expected_source_id": "c1"
+        }
+      ]
+    },
+    {
+      "history_id": "pronoun_context",
+      "messages": [
+        {
+          "source_id": "d1",
+          "speaker": "Priya",
+          "recorded_at": "2024-09-03T10:00",
+          "text": "My sister Kavya moved to Nagpur on September 2, 2024."
+        },
+        {
+          "source_id": "d2",
+          "speaker": "Priya",
+          "recorded_at": "2024-09-09T10:00",
+          "text": "She moved to Surat yesterday."
+        },
+        {
+          "source_id": "d3",
+          "speaker": "Priya",
+          "recorded_at": "2024-09-10T10:00",
+          "text": "I moved to Mysuru on September 9, 2024."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "pronoun_context_1",
+          "type": "pronoun",
+          "question": "Where does Kavya live now?",
+          "effective_at": "2024-09-11T12:00",
+          "known_at": "2024-09-11T23:59",
+          "expected_answer": "Surat",
+          "expected_source_id": "d2"
+        },
+        {
+          "question_id": "pronoun_context_2",
+          "type": "historical",
+          "question": "Where was Kavya living on September 5?",
+          "effective_at": "2024-09-05T12:00",
+          "known_at": "2024-09-11T23:59",
+          "expected_answer": "Nagpur",
+          "expected_source_id": "d1"
+        },
+        {
+          "question_id": "pronoun_context_3",
+          "type": "current",
+          "question": "Where does Priya live now?",
+          "effective_at": "2024-09-11T12:00",
+          "known_at": "2024-09-11T23:59",
+          "expected_answer": "Mysuru",
+          "expected_source_id": "d3"
+        }
+      ]
+    }
+  ]
+}

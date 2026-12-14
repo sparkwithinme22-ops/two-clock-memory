@@ -1,0 +1,183 @@
+{
+  "histories": [
+    {
+      "history_id": "delay",
+      "messages": [
+        {
+          "source_id": "delay_msg_1",
+          "speaker": "Anika",
+          "recorded_at": "2025-01-02T18:00",
+          "text": "I moved to Nashik on January 1, 2025."
+        },
+        {
+          "source_id": "delay_msg_2",
+          "speaker": "Anika",
+          "recorded_at": "2025-01-10T18:00",
+          "text": "I moved to Kolhapur five days ago."
+        }
+      ],
+      "labeled_updates": {
+        "delay_msg_1": {
+          "subject": "Anika",
+          "location": "Nashik",
+          "effective_date": "2025-01-01"
+        },
+        "delay_msg_2": {
+          "subject": "Anika",
+          "location": "Kolhapur",
+          "effective_date": "2025-01-05"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "delay_1",
+          "question": "Where did Anika live on January 3?",
+          "effective_at": "2025-01-03T12:00",
+          "known_at": "2025-01-11T23:59",
+          "expected_answer": "Nashik",
+          "expected_source_id": "delay_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "delay_2",
+          "question": "What was Anika's last known residence on January 8 using reports available that day?",
+          "effective_at": "2025-01-08T12:00",
+          "known_at": "2025-01-08T23:59",
+          "expected_answer": "Nashik",
+          "expected_source_id": "delay_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "delay_3",
+          "question": "Where did Anika live on January 8 given reports available January 11?",
+          "effective_at": "2025-01-08T12:00",
+          "known_at": "2025-01-11T23:59",
+          "expected_answer": "Kolhapur",
+          "expected_source_id": "delay_msg_2",
+          "stale_answers": [
+            "Nashik"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "correction",
+      "messages": [
+        {
+          "source_id": "correction_msg_1",
+          "speaker": "Ada",
+          "recorded_at": "2025-01-03T18:00",
+          "text": "I moved to Turin on January 2, 2025."
+        },
+        {
+          "source_id": "correction_msg_2",
+          "speaker": "Ada",
+          "recorded_at": "2025-01-08T18:00",
+          "text": "Correction: the city I moved to on January 2, 2025 was Genoa."
+        }
+      ],
+      "labeled_updates": {
+        "correction_msg_1": {
+          "subject": "Ada",
+          "location": "Turin",
+          "effective_date": "2025-01-02"
+        },
+        "correction_msg_2": {
+          "subject": "Ada",
+          "location": "Genoa",
+          "effective_date": "2025-01-02"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "correction_1",
+          "question": "What was Ada's last reported residence on January 4?",
+          "effective_at": "2025-01-04T12:00",
+          "known_at": "2025-01-04T23:59",
+          "expected_answer": "Turin",
+          "expected_source_id": "correction_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "correction_2",
+          "question": "Using reports through January 9, where did Ada live on January 4?",
+          "effective_at": "2025-01-04T12:00",
+          "known_at": "2025-01-09T23:59",
+          "expected_answer": "Genoa",
+          "expected_source_id": "correction_msg_2",
+          "stale_answers": [
+            "Turin"
+          ]
+        }
+      ]
+    },
+    {
+      "history_id": "pronoun",
+      "messages": [
+        {
+          "source_id": "pronoun_msg_1",
+          "speaker": "Jonah",
+          "recorded_at": "2025-01-03T18:00",
+          "text": "My aunt Ruth moved to Bremen on January 2, 2025."
+        },
+        {
+          "source_id": "pronoun_msg_2",
+          "speaker": "Jonah",
+          "recorded_at": "2025-01-12T18:00",
+          "text": "She moved to Bonn four days ago."
+        },
+        {
+          "source_id": "pronoun_msg_3",
+          "speaker": "Jonah",
+          "recorded_at": "2025-01-13T18:00",
+          "text": "She might move to Essen later this year."
+        }
+      ],
+      "labeled_updates": {
+        "pronoun_msg_1": {
+          "subject": "Ruth",
+          "location": "Bremen",
+          "effective_date": "2025-01-02"
+        },
+        "pronoun_msg_2": {
+          "subject": "Ruth",
+          "location": "Bonn",
+          "effective_date": "2025-01-08"
+        }
+      },
+      "questions": [
+        {
+          "question_id": "pronoun_1",
+          "question": "Where was Ruth living on January 6?",
+          "effective_at": "2025-01-06T12:00",
+          "known_at": "2025-01-14T23:59",
+          "expected_answer": "Bremen",
+          "expected_source_id": "pronoun_msg_1",
+          "stale_answers": []
+        },
+        {
+          "question_id": "pronoun_2",
+          "question": "Where did Ruth live on January 9 using reports through January 14?",
+          "effective_at": "2025-01-09T12:00",
+          "known_at": "2025-01-14T23:59",
+          "expected_answer": "Bonn",
+          "expected_source_id": "pronoun_msg_2",
+          "stale_answers": [
+            "Bremen"
+          ]
+        },
+        {
+          "question_id": "pronoun_3",
+          "question": "Where does Ruth live now?",
+          "effective_at": "2025-01-14T12:00",
+          "known_at": "2025-01-14T23:59",
+          "expected_answer": "Bonn",
+          "expected_source_id": "pronoun_msg_2",
+          "stale_answers": [
+            "Bremen"
+          ]
+        }
+      ]
+    }
+  ]
+}
